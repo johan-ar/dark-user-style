@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Dark scheme color",
+  "version": "1.0",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "match_about_blank": true,
+      "match_origin_as_fallback": true,
+      "all_frames": true,
+      "css": ["userStyle.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

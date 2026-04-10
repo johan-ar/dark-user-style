@@ -1,0 +1,29 @@
+:root,
+html {
+  font-family: sans-serif;
+  color-scheme: dark light;
+}
+
+* {
+  accent-color: var(--arc-background-simple-color);
+}
+
+@media (prefers-color-scheme: dark) {
+  input,
+  button,
+  textarea,
+  select {
+    background-color: rgb(59, 59, 59);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    padding: 2px 4px;
+  }
+  iframe,
+  fieldset,
+  hr {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  iframe {
+    border-radius: 4px;
+  }
+}
